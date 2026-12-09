@@ -1,0 +1,64 @@
+  ** Entering curvefit subroutine **
+
+    number of points     10
+    number of parameters 2
+    max iterations       100
+    fit tolerance        1.0E-04
+
+ iteration    bisections    max |corr|   RMS residuals
+     1             0        6.709E+00      4.774E-01
+     2             0        5.847E-01      1.151E-01
+     3             0        1.636E-01      1.117E-01
+     4             0        4.278E-02      1.115E-01
+     5             0        1.134E-02      1.115E-01
+     6             0        3.024E-03      1.115E-01
+     7             0        8.074E-04      1.115E-01
+     8             0        2.156E-04      1.115E-01
+     9             0        5.758E-05      1.115E-01
+  fit successfull
+
+  Final fitting parameters
+   75.711998         0.000058
+   73.864306         0.000040
+
+ # T(K), S(exp), S(fit)
+  353      1.000000      0.998772
+  373      1.000000      0.993674
+  393      0.956000      0.970494
+  413      0.830000      0.898384
+  433      0.740000      0.757621
+  453      0.639000      0.599323
+  473      0.544000      0.494707
+  493      0.460000      0.440509
+  513      0.392000      0.417857
+  533      0.368000      0.414201
+
+  ** Exiting curvefit subroutine **
+
+[[Fit Statistics]]
+    # fitting method   = leastsq
+    # function evals   = 25
+    # data points      = 10
+    # variables        = 2
+    chi-square         = 0.01242555
+    reduced chi-square = 0.00155319
+    Akaike info crit   = -62.9058588
+    Bayesian info crit = -62.3006886
+[[Variables]]
+    dG_CO2:  75711.9918 +/- 989.409313 (1.31%) (init = 80000)
+    dG_H2O:  73864.3024 +/- 678.752308 (0.92%) (init = 80000)
+[[Correlations]] (unreported correlations are < 0.100)
+    C(dG_CO2, dG_H2O) = +0.9177
+
+T(K)         | Residual    
+---------------------------
+353          | -0.00123    
+373          | -0.00633    
+393          |  0.01449     
+413          |  0.06838     
+433          |  0.01762     
+453          | -0.03968    
+473          | -0.04929    
+493          | -0.01949    
+513          |  0.02586     
+533          |  0.04620 
