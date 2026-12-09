@@ -1,0 +1,61 @@
+  ** Entering curvefit subroutine **
+
+    number of points     10
+    number of parameters 2
+    max iterations       100
+    fit tolerance        1.0E-04
+
+ iteration    bisections    max |corr|   RMS residuals
+     1             0        3.705E+00      3.523E-01
+     2             0        5.959E-02      1.172E-01
+     3             0        3.565E-03      1.165E-01
+     4             0        1.052E-03      1.165E-01
+     5             0        2.975E-04      1.165E-01
+     6             0        8.407E-05      1.165E-01
+  fit successfull
+
+  Final fitting parameters
+   78.115362         0.000084
+   76.349647         0.000059
+
+ # T(K), S(exp), S(fit)
+  353      1.000000      0.998947
+  373      1.000000      0.994318
+  393      0.956000      0.972348
+  413      0.830000      0.901109
+  433      0.740000      0.758020
+  453      0.639000      0.596832
+  473      0.544000      0.492700
+  493      0.460000      0.440629
+  513      0.392000      0.419658
+  533      0.368000      0.416374
+
+  ** Exiting curvefit subroutine **
+
+[[Fit Statistics]]
+    # fitting method   = leastsq
+    # function evals   = 28
+    # data points      = 10
+    # variables        = 2
+    chi-square         = 0.01357190
+    reduced chi-square = 0.00169649
+    Akaike info crit   = -62.0233895
+    Bayesian info crit = -61.4182193
+[[Variables]]
+    dG_CO2:  78115.4382 +/- 1030.34210 (1.32%) (init = 80000)
+    dG_H2O:  76349.7006 +/- 720.061243 (0.94%) (init = 80000)
+[[Correlations]] (unreported correlations are < 0.100)
+    C(dG_CO2, dG_H2O) = +0.9202
+
+T(K)         | Residual    
+---------------------------
+353          | -0.00105    
+373          | -0.00568    
+393          |  0.01635     
+413          |  0.07111     
+433          |  0.01802     
+453          | -0.04217    
+473          | -0.05130    
+493          | -0.01937    
+513          |  0.02766     
+533          |  0.04837

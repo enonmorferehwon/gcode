@@ -1,0 +1,68 @@
+  ** Entering curvefit subroutine **
+
+    number of points     10
+    number of parameters 2
+    max iterations       100
+    fit tolerance        1.0E-04
+
+ iteration    bisections    max |corr|   RMS residuals
+     1             0        6.410E+00      4.371E-01
+     2             0        3.823E+00      2.312E-01
+     3             0        1.178E+00      1.548E-01
+     4             0        3.730E-01      1.440E-01
+     5             0        1.302E-01      1.430E-01
+     6             0        4.681E-02      1.429E-01
+     7             0        1.694E-02      1.428E-01
+     8             0        6.144E-03      1.428E-01
+     9             0        2.230E-03      1.428E-01
+    10             0        8.094E-04      1.428E-01
+    11             0        2.939E-04      1.428E-01
+    12             0        1.067E-04      1.428E-01
+    13             0        3.873E-05      1.428E-01
+  fit successfull
+
+  Final fitting parameters
+   91.795200         0.000039
+   90.386754         0.000029
+
+ # T(K), S(exp), S(fit)
+  353      1.000000      0.999559
+  373      1.000000      0.996914
+  393      0.956000      0.980925
+  413      0.830000      0.915373
+  433      0.740000      0.759872
+  453      0.639000      0.583042
+  473      0.544000      0.483299
+  493      0.460000      0.442523
+  513      0.392000      0.429272
+  533      0.368000      0.427822
+
+  ** Exiting curvefit subroutine **
+
+[[Fit Statistics]]
+    # fitting method   = leastsq
+    # function evals   = 34
+    # data points      = 10
+    # variables        = 2
+    chi-square         = 0.02040362
+    reduced chi-square = 0.00255045
+    Akaike info crit   = -57.9462812
+    Bayesian info crit = -57.3411110
+[[Variables]]
+    dG_CO2:  91795.0882 +/- 1263.00967 (1.38%) (init = 80000)
+    dG_H2O:  90386.6693 +/- 955.239155 (1.06%) (init = 80000)
+[[Correlations]] (unreported correlations are < 0.100)
+    C(dG_CO2, dG_H2O) = +0.9320
+
+T(K)         | Residual    
+---------------------------
+353          | -0.00044    
+373          | -0.00309    
+393          |  0.02492     
+413          |  0.08537     
+433          |  0.01987     
+453          | -0.05596    
+473          | -0.06070    
+493          | -0.01748    
+513          |  0.03727     
+533          |  0.05982
